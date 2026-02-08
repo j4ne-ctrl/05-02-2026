@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TUGAS CSS DASAR - VERSI GABUNGAN</title>
+
+    <style>
+
+        /* ===== STYLE DASAR ===== */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial;
+            background-color: #dcdcdc;
+            margin: 0;
+        }
+
+        #wrapper {
+            width: 85%;
+            margin: 20px auto;
+        }
+
+        /* ===== HEADER ===== */
+        .header {
+            background-color: #820004;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px 10px 0 0;
+        }
+
+        /* ===== SIDEBAR ===== */
+        .nav {
+            background-color: #003d4d;
+            width: 22%;
+            height: 1200px;
+            float: left;
+            color: white;
+            padding: 15px;
+        }
+
+        .nav h3 {
+            text-align: center;
+        }
+
+        .nav ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .nav ul li {
+            padding: 10px;
+            margin: 8px 0;
+            background-color: #005f73;
+            border-radius: 5px;
+            text-align: center;
+        }
+
+        .nav ul li a {
+            color: white;
+            text-decoration: none;
+            display: block;
+        }
+
+        .nav ul li:hover {
+            background-color: #0a9396;
+        }
+
+        /* ===== CONTENT ===== */
+        .content {
+            background-color: white;
+            width: 74%;
+            float: right;
+            padding: 20px;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        /* ===== JUDUL BAB ===== */
+        .judul-bab {
+            background: #f0f0f0;
+            padding: 12px;
+            margin-top: 40px;
+            margin-bottom: 15px;
+            border-bottom: 3px solid #820004;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        /* ===== BACKGROUND ===== */
+        .latihan-background div {
+            width: 90%;
+            margin: 10px auto;
+            height: 90px;
+            border-radius: 8px;
+        }
+
+        .bgcolor {
+            background-color: #ff4533;
+        }
+
+        .bgimage {
+            background-image: url("batako.jpg");
+        }
+
+        .bgposition {
+            height: 200px;
+            background: url("logo.png") #382004 no-repeat left;
+        }
+
+        .gradient1 {
+            background: linear-gradient(to right, red, yellow, green);
+        }
+
+        .gradient2 {
+            background: linear-gradient(red, yellow, green);
+        }
+
+        /* ===== LAYOUT ===== */
+        .layout {
+            background-color: #32479e;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .layout .container {
+            width: 95%;
+            margin: auto;
+            background: white;
+        }
+
+        .layout header {
+            width: 100%;
+            height: 100px;
+            background: #820215;
+        }
+
+        .layout nav {
+            width: 20%;
+            height: 300px;
+            background: #002f42;
+            float: left;
+        }
+
+        .layout .isi {
+            width: 80%;
+            height: 300px;
+            float: right;
+        }
+
+        .layout footer {
+            width: 100%;
+            height: 50px;
+            background: #230160;
+            clear: both;
+        }
+
+        /* ===== TEXT ===== */
+        .maroon {
+            color: maroon;
+        }
+
+        .navy {
+            color: navy;
+        }
+
+        .indigo {
+            color: indigo;
+        }
+
+        .spacing {
+            letter-spacing: 2px;
+            word-spacing: 5px;
+        }
+
+        .uppercase {
+            text-transform: uppercase;
+        }
+
+        .lowercase {
+            text-transform: lowercase;
+        }
+
+        .capitalize {
+            text-transform: capitalize;
+        }
+
+        /* ===== BORDER ===== */
+        .solid {
+            border: 4px solid black;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        .dotted {
+            border: 4px dotted black;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        .double {
+            border: 4px double black;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        .round {
+            border-radius: 15px;
+        }
+
+        /* ===== POSITION ===== */
+        .container-pos {
+            width: 80%;
+            height: 180px;
+            overflow: auto;
+            border: 2px solid black;
+            margin: 20px auto;
+            padding: 10px;
+            position: relative;
+        }
+
+        .relative {
+            position: relative;
+            left: 20px;
+            border: 2px solid red;
+        }
+
+        .absolute {
+            position: absolute;
+            border: 2px solid blue;
+            bottom: 10px;
+            right: 10px;
+        }
+        /* ===== NAVBAR ===== */
+        .menu ul.horizontal {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            background: red;
+            overflow: hidden;
+        }
+
+        .menu ul.horizontal li {
+            display: inline-block;
+        }
+
+        .menu ul.horizontal li a {
+            color: white;
+            padding: 10px 15px;
+            text-decoration: none;
+            display: block;
+        }
+
+        .menu ul.horizontal li a:hover {
+            background: darkred;
+        }
+
+        .nav-vertical {
+            width: 25%;
+            float: left;
+            margin-top: 10px;
+        }
+
+        ul.vertical {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            background-color: #e2e0e0;
+            border-radius: 10px;
+        }
+
+        ul.vertical li a {
+            display: block;
+            text-decoration: none;
+            color: black;
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ccc;
+        }
+
+        ul.vertical li a:hover {
+            background-color: #777777;
+            color: white;
+        }
+
+
+        /* ===== COLUMN ===== */
+        .news {
+            column-count: 2;
+            column-gap: 30px;
+            padding: 10px;
+            background: #f9f9f9;
+            border-radius: 10px;
+        }
+
+        /* ===== GALLERY ===== */
+        .box {
+            width: 180px;
+            float: left;
+            margin: 15px;
+            border: 2px solid gray;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .box img {
+            width: 100%;
+            height: 120px;
+        }
+
+        .clear {
+            clear: both;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div id="wrapper">
+
+    <div class="header">
+        <h1>TUGAS CSS DASAR JANE</h1>
+    </div>
+
+    <div class="nav">
+        <h3>Menu Latihan</h3>
+        <ul>
+            <li><a href="#background">Background</a></li>
+            <li><a href="#layout">Layout</a></li>
+            <li><a href="#text">Text</a></li>
+            <li><a href="#border">Border</a></li>
+            <li><a href="#position">Position</a></li>
+            <li><a href="#navbar">Navbar</a></li>
+            <li><a href="#column">Column</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+        </ul>
+    </div>
+
+    <div class="content">
+
+        <div class="judul-bab" id="background">
+            LATIHAN 1 : BACKGROUND
+        </div>
+
+        <div class="latihan-background">
+            <div class="bgcolor"></div>
+            <div class="bgimage"></div>
+            <div class="bgposition"></div>
+            <div class="gradient1"></div>
+            <div class="gradient2"></div>
+        </div>
+
+        <div class="judul-bab" id="layout">
+            LATIHAN 2 : LAYOUT
+        </div>
+
+        <div class="layout">
+            <div class="container">
+                <header></header>
+                <nav></nav>
+                <div class="isi"></div>
+                <footer></footer>
+            </div>
+        </div>
+
+        <div class="judul-bab" id="text">
+            LATIHAN 3 : TEXT
+        </div>
+        <fieldset>
+            <legend>Text Color</legend>
+            <p class="maroon">Ini warna maroon</p>
+            <p class="navy">Ini warna navy</p>
+            <p class="indigo">Ini warna indigo</p>
+        </fieldset>
+        <fieldset>
+            <legend>Spacing</legend>
+            <p class="spacing">
+                It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.
+            </p>
+        </fieldset>
+        <fieldset>
+            <legend>Transform</legend>
+            <p class="uppercase">ini adalah contoh transform uppercase.</p>
+            <p class="lowercase">ini adalah contoh transform lowercase.</p>
+            <p class="capitalize">ini adalah contoh transform capitalized.</p>
+        </fieldset>
+        <fieldset>
+            <legend>Font Style</legend>
+            <p class="paragraf-style">
+                CSS dapat mengatur style dari teks yang ada pada halaman web yang dibuat. Terdapat beberapa property yang dapat digunakan untuk mengatur style teks yaitu sebagai berikut.
+                <ul>
+                    <li>text-align: digunakan untuk mengatur perataan teks.</li>
+                    <li>color: digunakan untuk memberikan warna pada teks.</li>
+                    <li>letter-spacing: mengatur jarak antar karakter.</li>
+                    <li>word-spacing: mengatur jarak antar kata.</li>
+                </ul>
+            </p>
+        </fieldset>
+
+        <div class="judul-bab" id="border">
+            LATIHAN 4 : BORDER
+        </div>
+
+        <p class="solid">Border Solid</p>
+        <p class="dotted">Border Dotted</p>
+        <p class="double round">Border Double Round</p>
+
+        <div class="judul-bab" id="position">
+            LATIHAN 5 : POSITION
+        </div>
+
+        <div class="container-pos">
+            <p class="relative">Contoh Relative</p>
+            <p class="absolute">Contoh Absolute</p>
+        </div>
+
+        
+
+        <div class="judul-bab" id="navbar">
+            LATIHAN 6 : NAVIGATION BAR
+        </div>
+
+        <div class="menu">
+            <ul class="horizontal">
+                <li><a href="#">Beranda</a></li>
+                <li><a href="#">Profil</a></li>
+                <li><a href="#">Kontak</a></li>
+                <li><a href="#">Layanan</a></li>
+            </ul>
+        </div>
+
+        <div style="overflow: hidden; margin-top: 20px;">
+
+            <nav class="nav-vertical">
+                <ul class="vertical">
+                    <li><a href="#">Beranda</a></li>
+                    <li><a href="#">Profil</a></li>
+                    <li><a href="#">Kontak</a></li>
+                    <li><a href="#">Layanan</a></li>
+                </ul>
+            </nav>
+
+            <div style="float:left; padding:20px;">
+                <p>Contoh area di samping navbar vertical...</p>
+            </div>
+
+        </div>
+
+        <div class="clear"></div>
+        <div class="judul-bab" id="column">
+            LATIHAN 7 : MULTIPLE COLUMN
+        </div>
+
+        <div class="news">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+            Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            Ut enim ad minim veniam.
+        </div>
+
+        <div class="judul-bab" id="gallery">
+            LATIHAN 8 : IMAGE GALLERY
+        </div>
+
+        <div class="box">
+            <img src="jane.jpg">
+            <div>Jane webcam</div>
+        </div>
+
+        <div class="box">
+            <img src="download (6) (1).jpg">
+            <div>Travis Scott</div>
+        </div>
+
+        <div class="box">
+            <img src="ellie williams (1).jpg">
+            <div>Ellie Williams</div>
+        </div>
+
+        <div class="clear"></div>
+
+    </div>
+
+    <div class="clear"></div>
+
+</div>
+
+</body>
+</html>
